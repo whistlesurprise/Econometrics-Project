@@ -1,0 +1,16 @@
+name: econometrics
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - matplotlib
+  - pyarrow
+  - numpy
+  - scikit-learn
+  - seaborn
+  - jupyter
+  - scipy
+  - pandas
+  - statsmodels
+  - openpyxl
+prefix: /Users/cemkoymen/anaconda3/envs/econometrics
